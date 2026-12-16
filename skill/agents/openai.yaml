@@ -1,0 +1,4 @@
+interface:
+  display_name: "База знаний"
+  short_description: "Ведение и проверка локальных знаний в Markdown"
+  default_prompt: "Используй $knowledge-base, чтобы найти владельцев фактов, проверить источники и актуализировать базу знаний."

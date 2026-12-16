@@ -1,0 +1,1 @@
+{"conditions":{"dataset":"synthetic-v1"},"tasks":[{"id":"d","split":"dev","score":0.5,"errors":["MISSING"],"unsupported":false,"leakage":false},{"id":"h","split":"holdout","score":0.5,"errors":[],"unsupported":false,"leakage":false}]}
